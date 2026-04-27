@@ -1,0 +1,37 @@
+:root{
+     --main:white;
+     --xyz:green;
+}
+h1{
+    color:var(--main);
+background-color: var(--xyz);
+}
+h2{
+    color: var(--main);
+    background-color: var(--xyz);
+}
+/* p{
+color: rgb(230, 6, 62);
+}
+p::first-line{
+    color: rgb(0, 123, 231);
+   background-color: azure;
+}
+p::after{
+ content: "😁";
+}
+p::before{
+ content: "👌";
+} */
+div{
+    color: aqua;
+    p{ color: black;
+  ul{
+     color: rgb(90, 15, 218);
+    li{
+         color: rgb(207, 89, 20);
+
+    }
+  }  
+  }
+}

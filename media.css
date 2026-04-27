@@ -1,0 +1,68 @@
+.main_heading{
+    color: white;
+   background-color: rgb(3, 19, 255);
+   opacity: 0.5;
+}
+@media screen and (min-width: 280px) and (max-width: 400px) {
+   
+      .child{
+         width: 100%;
+         background-color: rgb(253, 16, 16);
+     }
+     }
+
+.grand-parent{
+    display: flex;
+    justify-content: center;
+}
+.parent{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 80%;
+    gap: 10px;
+    justify-content: center;
+    border: 2px solid black;
+    background-color: aqua;
+     padding: 10px;
+}
+.child{
+ width: 250px;
+ height: 320px;
+ border: 2px solid black;
+ background-color: aqua;
+ border-radius: 12px;
+
+}
+
+
+
+
+
+.linerGradient{
+    height: 500px;
+    width: 100%;
+    border: 1px solid black;
+    background:linear-gradient(to right,black,green,grey)
+     /* background:radial-gradient( ellipse,rgb(247, 132, 132),rgb(183, 219, 240),rgb(255, 14, 14),rgb(246, 189, 3)); */
+     /* background:conic-gradient( black,green,grey,red) */
+ /* opacity: 0.7; */
+ /* filter:blur(50px) ; */
+ 
+}
+
+.linearChild{
+ background:radial-gradient( ellipse,rgb(19, 13, 13),rgb(12, 156, 238),rgb(157, 218, 24),rgb(246, 189, 3));
+    transition: all 3s  ease-out 3s;
+}
+.linearChild:hover{ 
+transform: rotate(360deg);
+
+}
+
+@media screen and (min-width:500px) and (max-width:700px) {
+    .child{
+        width: 100%;
+        background-color: brown;
+    }
+}
